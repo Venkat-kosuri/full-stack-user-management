@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"pages\\\\index.tsx -> @components/UserForm\":{\"id\":\"pages\\\\index.tsx -> @components/UserForm\",\"files\":[\"static/chunks/src_components_UserForm_tsx.js\"]}}"

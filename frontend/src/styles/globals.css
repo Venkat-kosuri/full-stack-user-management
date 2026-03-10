@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global base tokens keep parity between design and code */
+:root {
+	color-scheme: light;
+}
+
+@layer base {
+	* {
+		@apply box-border;
+	}
+
+	html,
+	body,
+	#__next {
+		@apply h-full;
+	}
+
+	body {
+		@apply bg-slate-50 text-slate-900 antialiased;
+	}
+}
+
+
